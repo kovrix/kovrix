@@ -88,7 +88,7 @@
 
 <div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kovrix&theme=github_dark" />
-  <img alt="Profile summary card" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kovrix&theme=github" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com/?user=kovrix&hide_border=true&theme=github-dark-blue" />
+  <img alt="Contribution streak" src="https://streak-stats.demolab.com/?user=kovrix&hide_border=true&theme=default" />
 </picture>
 </div>
