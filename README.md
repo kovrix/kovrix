@@ -1,11 +1,19 @@
+<div align="center">
+
 # Hi, I'm Yevhenii Kovrukov 👋
 
 **Full-stack Developer · React / Next.js · Node.js / NestJS · TypeScript**
 
 6+ years of experience · Vinnytsia, Ukraine · Remote · Open to full-time, part-time and freelance work
 
+<br>
+
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/evgeniy-kovrukov)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kovrix@gmail.com)
+
+</div>
+
+<br>
 
 ## What I can build for you
 
@@ -13,12 +21,16 @@
 - **Dashboards and internal tools:** reports, editable tables, drill-downs and filters over large datasets
 - **Fixes for existing products:** faster pages and queries, lower cloud bills, accessibility (WCAG, European Accessibility Act)
 
+<br>
+
 ## Results from production
 
 - Built high-load ad websites and search pages serving **45–50M monthly users**
 - Cut the launch time of a new website **from weeks to about 45 minutes** with an automation tool
 - Reduced infrastructure costs **from thousands to hundreds of dollars**
 - Led the migration of [silpo.ua](https://silpo.ua)'s front end from **React 15 to React 18**
+
+<br>
 
 ## Featured projects
 
@@ -28,6 +40,8 @@
 | [task-tracker-api](https://github.com/kovrix/task-tracker-api) · [web client](https://github.com/kovrix/task-tracker-web) | Task tracker with JWT auth, roles, rate limiting and background jobs | FastAPI, PostgreSQL, Redis, React |
 | [DeyeBattery](https://github.com/kovrix/DeyeBattery) | Unofficial iPhone and Apple Watch widget showing the battery of a Deye inverter (read-only) | Swift, WidgetKit, watchOS |
 | [weather](https://github.com/kovrix/weather) | Weather app with swappable data providers and offline support | Expo, React Native, Zustand |
+
+<br>
 
 ## Stack
 
