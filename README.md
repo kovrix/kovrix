@@ -86,7 +86,9 @@
 
 ## Activity
 
+<div align="center">
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=kovrix&theme=github-compact&hide_border=true&area=true" />
-  <img alt="Contribution activity graph" src="https://github-readme-activity-graph.vercel.app/graph?username=kovrix&theme=github-light&hide_border=true&area=true" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kovrix&theme=github_dark" />
+  <img alt="Profile summary card" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=kovrix&theme=github" />
 </picture>
+</div>
