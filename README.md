@@ -4,10 +4,11 @@
 
 **Full-stack Developer · React / Next.js · Node.js / NestJS · TypeScript**
 
-6+ years of experience · Vinnytsia, Ukraine · Remote · Open to full-time, part-time and freelance work
+6+ years of experience · Open to full-time, part-time and freelance work
 
 <br>
 
+[![Website](https://img.shields.io/badge/kovrukov.vercel.app-4A6FA5?style=for-the-badge&logo=googlechrome&logoColor=white)](https://kovrukov.vercel.app/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/evgeniy-kovrukov)
 [![Email](https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:kovrix@gmail.com)
 [![Location](https://img.shields.io/badge/Vinnytsia%2C_Ukraine-Remote-555?style=for-the-badge)](#)
